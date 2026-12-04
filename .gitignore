@@ -1,5 +1,6 @@
 dist/
-node_modules/
+# No trailing slash: a worktree may link node_modules to the main checkout, and "node_modules/" ignores only a real folder.
+node_modules
 .impeccable/review/
 .impeccable/decision/
 .impeccable/config.local.json
